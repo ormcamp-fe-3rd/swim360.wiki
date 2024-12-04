@@ -11,7 +11,8 @@
 
 ![image](https://github.com/user-attachments/assets/ece18c76-21ef-409d-aa82-435198a66c1a)
 
-## 기술 스택
+### 기술 스택
+
 
 <div align="center">
 
@@ -25,7 +26,7 @@
 
 <div style="list-style: none;" id="user-content-toc">
 
-<h2> 협업 도구 </h2>
+### 협업 도구 
 
 <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=github,figma,discord" />
@@ -35,13 +36,13 @@
 
 <br/><br/>
 
-## 상세 페이지
+### 상세 페이지
 
-### 1. 프로젝트 일정
-### 2. 팀 컨벤션
-### 3. 회의록
-### 4. 개발 중 문제 및 해결 경험
-### 5. 자체 피드백
+### 1. [프로젝트 일정](https://github.com/ormcamp-fe-3rd/swim360/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EC%A0%95)
+### 2. [팀 컨벤션](https://github.com/ormcamp-fe-3rd/swim360/wiki/2.-%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
+### 3. [회의록](https://github.com/ormcamp-fe-3rd/swim360/wiki/3.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+### 4. [개발 중 문제 및 해결 경험](https://github.com/ormcamp-fe-3rd/swim360/wiki/4.-%EA%B0%9C%EB%B0%9C-%EC%A4%91-%EB%AC%B8%EC%A0%9C-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EA%B2%BD%ED%97%98)
+### 5. [자체 피드백](https://github.com/ormcamp-fe-3rd/swim360/wiki/5.-%EC%9E%90%EC%B2%B4-%ED%94%BC%EB%93%9C%EB%B0%B1)
 
 </div>
 
