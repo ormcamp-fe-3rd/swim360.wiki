@@ -1,5 +1,8 @@
+<div align="center">
+
 # 🏊‍♂️ Welcome to the swim360 wiki!
 
+</div>
 
 
 <br/>
@@ -19,11 +22,14 @@
 </div>
 
 <br/>
+
 ### 협업 도구
 
 <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=github,figma,discord" />
-  </a>
+</a>
+
+<br/><br/>
 
 ### 상세 페이지
 
