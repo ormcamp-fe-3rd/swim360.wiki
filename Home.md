@@ -23,9 +23,12 @@
 
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,tailwind,threejs,nodejs,express,sequelize,mysql,vite&perline=6" /> 
-    <img width="50px" src="https://github.com/user-attachments/assets/c7f0f555-67a5-4f22-87ca-6f6de80c4509" /> 
   </a>
+
+<br>
    
+ <img width="50px" src="https://github.com/user-attachments/assets/c7f0f555-67a5-4f22-87ca-6f6de80c4509" /> 
+
 <br>
 
 
