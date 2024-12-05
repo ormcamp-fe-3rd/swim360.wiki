@@ -40,10 +40,6 @@
     <img src="https://skillicons.dev/icons?i=github,figma,discord" />
 </a>
 
-<a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=github,figma,discord" />
-</a>
-
 </div>
 
 <br/><br/>
