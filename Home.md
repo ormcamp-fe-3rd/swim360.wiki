@@ -21,15 +21,23 @@
 
 <div align="center">
 
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,tailwind,threejs,nodejs,express,sequelize,mysql,vite&perline=6" /> 
+#### Frontend
+
+  <a>
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react" />  
+     <img width="50px" src="https://github.com/user-attachments/assets/d41b3c3b-6c38-4c65-836b-3ad59010b8a3">
+     <img src="https://skillicons.dev/icons?i=tailwind,vite" />
   </a>
+ <img width="50px" src="https://github.com/user-attachments/assets/c7f0f555-67a5-4f22-87ca-6f6de80c4509" />
 
-<br>
-   
- <img width="50px" src="https://github.com/user-attachments/assets/c7f0f555-67a5-4f22-87ca-6f6de80c4509" /> 
+#### Backend
 
-<br>
+  <a>
+    <img src="https://skillicons.dev/icons?i=nodejs,express,sequelize,mysql,aws" />
+  </a>
+  <img width="70px" src="https://github.com/user-attachments/assets/e7e991bb-1ec4-4959-a4f1-ee8db979d034">
+
+  <br>
 
 
 </div>
