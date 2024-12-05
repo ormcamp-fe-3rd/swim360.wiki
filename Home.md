@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏊‍♂️ Welcome to the SWIM 360 wiki!
+# 🌊 Welcome to the SWIM 360 wiki!
 
 </div>
 
