@@ -37,7 +37,7 @@
     <img src="https://skillicons.dev/icons?i=nodejs,express,sequelize,mysql,aws" />
   </a>
   <img width="70px" src="https://github.com/user-attachments/assets/e7e991bb-1ec4-4959-a4f1-ee8db979d034">
- <img width="50px" src="https://github.com/user-attachments/assets/0ecde664-6d6a-4628-96ff-715e9a42f671" />
+ <img width="55px" src="https://github.com/user-attachments/assets/0ecde664-6d6a-4628-96ff-715e9a42f671" />
 
   <br>
 
