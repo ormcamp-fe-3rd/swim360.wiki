@@ -19,12 +19,12 @@
 구매 결정을 더 쉽게 내리도록 도움 <br/>
 반품률 감소 및 고객 만족도 향상 기대<br/>
 
+
+### [🔗 피그마 작업](https://www.figma.com/design/wiSvWBt1ldrdNDoHLvzqGf/%EC%87%BC%ED%95%91%EB%AA%B0%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=14-48&node-type=canvas&t=e4X4DnWNPG7ekbZ8-0)
+
 <br/><br/>
 
 ## 기술스택
-
-### 🎨 피그마 작업 
-[🔗](https://www.figma.com/design/wiSvWBt1ldrdNDoHLvzqGf/%EC%87%BC%ED%95%91%EB%AA%B0%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=14-48&node-type=canvas&t=e4X4DnWNPG7ekbZ8-0)
 
 ### 📕 Frontend
 
