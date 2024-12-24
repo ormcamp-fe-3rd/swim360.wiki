@@ -42,11 +42,10 @@
 
 <a>
   <img src="https://skillicons.dev/icons?i=nodejs,express,sequelize,mysql,aws" />
-  <img width="70px" src="https://github.com/user-attachments/assets/e7e991bb-1ec4-4959-a4f1-ee8db979d034">
   <img width="55px" src="https://github.com/user-attachments/assets/0ecde664-6d6a-4628-96ff-715e9a42f671" />
 </a>
 
-<div>Node.js, Express, Sequelize, Mysql, Axios, (AWS, AmazonS3, AmazonEC2) </div>
+<div>Node.js, Express, Sequelize, Mysql, Axios, (AWS, AmazonEC2) </div>
 
 
 <div style="list-style: none;" id="user-content-toc">
