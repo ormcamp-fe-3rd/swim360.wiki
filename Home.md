@@ -29,23 +29,46 @@
 ### 📕 Frontend
 
 <a>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react" />  
-  <img width="50px" src="https://github.com/user-attachments/assets/d41b3c3b-6c38-4c65-836b-3ad59010b8a3">
-  <img width="50px" src="https://github.com/user-attachments/assets/c7f0f555-67a5-4f22-87ca-6f6de80c4509" />
-  <img src="https://skillicons.dev/icons?i=tailwind,vite" />
+<img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS-563d7c?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=Typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=black"/><br/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=Vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/React Three Fiber-000000?style=for-the-badge&logo=Three.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=for-the-badge&logo=Tailwind CSS&logoColor=white"/>
+<img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcn/ui&logoColor=white"/>
 </a>
 
+<!--
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react" />  
+  <img src="https://skillicons.dev/icons?i=tailwind,vite" />
+  <img width="50px" src="https://github.com/user-attachments/assets/d41b3c3b-6c38-4c65-836b-3ad59010b8a3"/>
+  <img width="50px" src="https://github.com/user-attachments/assets/c7f0f555-67a5-4f22-87ca-6f6de80c4509" />
+-->
 
-<div>HTML, CSS, Javascript, Typescript, React, ReactThreeFiber, Tailwind, Vite, shadcn</div>
+<br/>
 
 ### 📘 Backend
 
+
 <a>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,sequelize,mysql,aws" />
-  <img width="55px" src="https://github.com/user-attachments/assets/0ecde664-6d6a-4628-96ff-715e9a42f671" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=Node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white" />
+  <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><br/>
+  <img src="https://img.shields.io/badge/dbeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
+  <img src="https://img.shields.io/badge/axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" />
+  <img src="https://img.shields.io/badge/amazon web services-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
 </a>
 
-<div>Node.js, Express, Sequelize, Mysql, Axios, (AWS, AmazonEC2) </div>
+<!--
+  <img src="https://skillicons.dev/icons?i=nodejs,express,sequelize,mysql,aws" />
+  <img width="55px" src="https://github.com/user-attachments/assets/0ecde664-6d6a-4628-96ff-715e9a42f671" />
+Node.js, Express, Sequelize, Mysql, Axios, (AWS, AmazonEC2)
+-->
+
+
 
 
 <div style="list-style: none;" id="user-content-toc">
@@ -53,8 +76,13 @@
 ### 👯‍♂️ 협업 도구 
 
 <a>
-  <img src="https://skillicons.dev/icons?i=github,figma,discord" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/>
+  <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=Discord&logoColor=white" />
 </a>
+<!--
+  <img src="https://skillicons.dev/icons?i=github,figma,discord" />
+-->
 
 
 <br/><br/>
