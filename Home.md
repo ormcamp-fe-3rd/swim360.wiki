@@ -68,7 +68,10 @@
 Node.js, Express, Sequelize, Mysql, Axios, (AWS, AmazonEC2)
 -->
 
-
+### 📒 3D Modeling
+<div>
+  <img src="https://img.shields.io/badge/blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white"/>
+</div>
 
 
 <div style="list-style: none;" id="user-content-toc">
